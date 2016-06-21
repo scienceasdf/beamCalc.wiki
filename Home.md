@@ -1,0 +1,1 @@
+Welcome to the beamCalc wiki! The codes are for a QT program, solving mechanics of materials problems. The program can solve some easy beam bending curve, including simple supported beam, catilever beam and over-hangging beam. 
